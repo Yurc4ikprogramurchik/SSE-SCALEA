@@ -4,7 +4,7 @@
 
 const products = [
     // PORTE PVC
-    { id: 1, category: "doors", subcategory: "doors-pvc", price: "€600", size: "120x210 cm", img: "../door-pvc-1.jpg", name: "Porta in PVC" },
+    { id: 1, category: "doors", subcategory: "doors-pvc", price: "€800", size: "120x210 cm", img: "../door-pvc-1.jpg", name: "Porta in PVC" },
     { id: 2, category: "doors", subcategory: "doors-pvc", price: "€500", size: "87x210 cm", img: "../door-pvc-2.jpg", name: "Porta in PVC" },
     { id: 3, category: "doors", subcategory: "doors-pvc", price: "€500", size: "90x210 cm", img: "../door-pvc-3.jpg", name: "Porta in PVC" },
     { id: 23, category: "doors", subcategory: "doors-pvc", price: "€500", size: "90x210 cm", img: "../door-pvc-4.jpg", name: "Porta in PVC" },
